@@ -1,0 +1,57 @@
+{
+  "geode": "5.9.0",
+  "gd": {
+    "win": "2.2081"
+  },
+  "id": "efe.jhack",
+  "name": "JHack",
+  "version": "v1.0.0",
+  "developer": "Efe",
+  "description": "JHack - TAB ile acilan grafiksel Geometry Dash mod menusu.",
+  "settings": {
+    "menu-key": {
+      "name": "Menu Key",
+      "description": "JHack menusunu acip kapatir.",
+      "type": "keybind",
+      "default": "Tab",
+      "category": "universal",
+      "priority": 100
+    },
+    "noclip": {
+      "name": "Noclip",
+      "description": "Oyuncunun olmesini engeller.",
+      "type": "bool",
+      "default": false
+    },
+    "practice-music": {
+      "name": "Practice Music",
+      "description": "Practice modunda normal muzik davranisi (arayuz secenegi; uygulama sonraki surumde).",
+      "type": "bool",
+      "default": false
+    },
+    "speedhack": {
+      "name": "Speedhack",
+      "description": "Speedhack arayuz anahtari; uygulama sonraki surumde.",
+      "type": "bool",
+      "default": false
+    },
+    "no-particles": {
+      "name": "No Particles",
+      "description": "Parcaciklari gizleme arayuz anahtari; uygulama sonraki surumde.",
+      "type": "bool",
+      "default": false
+    },
+    "instant-complete": {
+      "name": "Instant Complete",
+      "description": "Test amacli arayuz anahtari; varsayilan kapali.",
+      "type": "bool",
+      "default": false
+    },
+    "fps-counter": {
+      "name": "FPS Counter",
+      "description": "FPS gostergesi arayuz anahtari; uygulama sonraki surumde.",
+      "type": "bool",
+      "default": false
+    }
+  }
+}
